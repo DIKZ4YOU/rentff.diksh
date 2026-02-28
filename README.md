@@ -1,0 +1,2 @@
+# rentff.diksh
+rental dik
