@@ -1,0 +1,50 @@
+╔══════════════════════════════════════════╗
+║       FF RENT - CARA UPLOAD              ║
+╚══════════════════════════════════════════╝
+
+ISI FOLDER INI:
+ 📄 index.html  → Aplikasi member (sewa akun)
+ 📄 admin.html  → Panel admin
+ 📄 ini file    → Panduan (boleh dihapus)
+
+═══════════════════════════════════════════
+CARA UPLOAD KE HOSTING / INTERNET:
+═══════════════════════════════════════════
+
+1. NETLIFY (GRATIS, PALING MUDAH):
+   → Buka netlify.com/drop
+   → Drag & drop FOLDER ini langsung
+   → Selesai! Dapat link otomatis
+
+2. CPANEL / SHARED HOSTING:
+   → Login cPanel hosting kamu
+   → Buka File Manager → public_html
+   → Upload index.html dan admin.html
+   → Akses via domain kamu
+
+3. VPS / SERVER:
+   → Upload ke /var/www/html/
+   → index.html   → domainmu.com
+   → admin.html   → domainmu.com/admin.html
+
+═══════════════════════════════════════════
+AKSES SETELAH UPLOAD:
+═══════════════════════════════════════════
+
+🎮 Member App : https://domainmu.com/
+🛡️ Admin Panel: https://domainmu.com/admin.html
+
+Login Admin:
+  Username : admin
+  Password : admin123
+
+═══════════════════════════════════════════
+CATATAN PENTING:
+═══════════════════════════════════════════
+
+✅ Tidak perlu install apapun
+✅ Tidak perlu Node.js atau npm
+✅ Data tersimpan otomatis di browser
+⚠️  Data tiap browser/device terpisah
+⚠️  Butuh koneksi internet (load library React)
+
